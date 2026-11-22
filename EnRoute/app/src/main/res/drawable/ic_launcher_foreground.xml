@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Note de musique sur une route -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#4A6D94" android:pathData="M44,86 L50,40 L58,40 L64,86 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M53,48h2v6h-2z M53,60h2v7h-2z M53,73h2v8h-2z" />
+    <path android:fillColor="#FFD166"
+        android:pathData="M60,24 L74,20 L74,46 A6,6 0 1,1 70,40.4 L70,28.5 L64,30.2 L64,50 A6,6 0 1,1 60,44.4 Z" />
+</vector>
